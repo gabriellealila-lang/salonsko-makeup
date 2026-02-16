@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKO MAKEUP</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">
+    <img src="assets/logo.jng" alt="SKO Logo">
+    <h2>SKO-MAKEUP</h2>
+  </div>
+  <ul>
+    <li><a href="#makeup">Makeup</a></li>
+    <li><a href="#hair">Coiffure</a></li>
+    <li><a href="#manicure">Manucure</a></li>
+    <li><a href="#booking">Réservation</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <video autoplay muted loop>
+    <source src="assets/video.mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <h1>SKO-MAKEUP</h1>
+    <p>Salon de Beauté Professionnel a pointe-noire nous proposons les tresses, la pose perruques, la manucure, la pédicure, et les poses Cils</p>
+  </div>
+</section>
+
+<!-- DESCRIPTION SALON ET DIRIGEANTE -->
+<section class="section description">
+  <h2>À propos</h2>
+  <p><strong>Dirigeante :</strong> Haggai Bosnia  — passionnée de beauté et spécialisée dans la coiffure et le maquillage professionnel.</p>
+  <p>SKO-Makeup est un salon professionnel proposant : tresses, pose de perruques, manucure, pédicure, extensions de cils et maquillage pour toutes occasions.</p>
+</section>
+
+<!-- GALERIE 3D MAKEUP -->
+<section id="makeup" class="section">
+  <h2>Touts type de makeup-up</h2>
+  <div class="wrapper">
+    <div class="inner">
+      <div class="card" style="--i:0"><img src="assets/m1.jpg" alt="Makeup 1"></div>
+      <div class="card" style="--i:1"><img src="assets/m2.jpg" alt="Makeup 2"></div>
+      <div class="card" style="--i:2"><img src="assets/m3.jpg" alt="Makeup 3"></div>
+      <div class="card" style="--i:3"><img src="assets/m4.jpg" alt="Makeup 4"></div>
+      <div class="card" style="--i:4"><img src="assets/m5.jpg" alt="Makeup 5"></div>
+      <div class="card" style="--i:5"><img src="assets/m6.jpg" alt="Makeup 6"></div>
+      <div class="card" style="--i:6"><img src="assets/m7.jpg" alt="Makeup 7"></div>
+      <div class="card" style="--i:7"><img src="assets/m8.jpg" alt="Makeup 8"></div>
+      <div class="card" style="--i:8"><img src="assets/m9.jpg" alt="Makeup 9"></div>
+      <div class="card" style="--i:9"><img src="assets/m10.jpg" alt="Makeup 10"></div>
+    </div>
+  </div>
+</section>
+
+<!-- COIFFURE -->
+<section id="hair" class="section">
+  <h2>Coiffures que nous proposons</h2>
+  <div class="grid">
+    <div class="item"><img src="assets/h1.jpg" alt="Coiffure 1"><p>Tresse africaine</p></div>
+    <div class="item"><img src="assets/h2.jpg" alt="Coiffure 2"><p>Pose perruque</p></div>
+    <div class="item"><img src="assets/h3.jpg" alt="Coiffure 3"><p>Tresses avec meches</p></div>
+    <div class="item"><img src="assets/h4.jpg" alt="Coiffure 4"><p>Style Créatif</p></div>
+  </div>
+</section>
+
+<!-- MANUCURE / PEDICURE -->
+<section id="manicure" class="section">
+  <h2>Manucure & Pédicure</h2>
+  <div class="grid">
+    <div class="item"><img src="assets/n1.jpg" alt="French"><p>French</p></div>
+    <div class="item"><img src="assets/n2.jpg" alt="Vernis Gel"><p>Vernis Gel</p></div>
+    <div class="item"><img src="assets/n3.jpg" alt="Pose Vernis Simple"><p>Vernis Simple</p></div>
+    <div class="item"><img src="assets/n4.jpg" alt="Décoration Artistique"><p>Décoration Artistique</p></div>
+  </div>
+</section>
+
+<!-- RÉSERVATION -->
+<section id="booking" class="section booking">
+  <h2>Réserver un Rendez-vous</h2>
+  <form id="bookingForm">
+    <input type="text" placeholder="Votre nom" required>
+    <input type="email" placeholder="Votre email" required>
+    <label>Date :</label>
+    <input type="date" required>
+    <label>Heure :</label>
+    <input type="time" required>
+    <select required>
+      <option value="">Choisissez un service</option>
+      <option>Makeup Mariage</option>
+      <option>Makeup Shooting</option>
+      <option>Coiffure</option>
+      <option>Manucure</option>
+      <option>Pédicure</option>
+    </select>
+    <button type="submit">Réserver</button>
+  </form>
+  <div id="confirmation"></div>
+</section>
+
+<!-- TÉMOIGNAGES -->
+<section class="section">
+  <h2>Témoignages</h2>
+  <div class="testimonial-bubbles">
+    <div class="bubble">Super service et professionnel !</div>
+    <div class="bubble">Je recommande vivement SKO Makeup !</div>
+  </div>
+</section>
+
+<!-- RÉSEAUX SOCIAUX -->
+<section class="section">
+  <h2>Suivez-nous</h2>
+  <div class="social-card">
+    <ul>
+      <li class="iso-pro"><a href="#"><div class="circle">F</div></a><div class="text">Facebook sko-makeup</div></li>
+      <li class="iso-pro"><a href="#"><div class="circle">I</div></a><div class="text">Instagram sko-makeup</div></li>
+      <li class="iso-pro"><a href="#"><div class="circle">T</div></a><div class="text">TikTok sko-makeup</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Email: sko.makeup@outlook.com | Tel: +242 06 847 79 99</p>
+  <p>© 2026 SKO-MAKEUP</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

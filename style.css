@@ -1,0 +1,271 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#0c0c0c;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 10%;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+nav .logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+nav .logo img{
+  width:50px;
+  height:50px;
+  object-fit:contain;
+}
+
+nav h2{
+  font-family:'Playfair Display', serif;
+  color:#b266ff; /* violet/mauve */
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#b266ff;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  position:relative;
+}
+
+.hero video{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:brightness(0.3);
+}
+
+.hero-content{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+}
+
+.hero-content h1{
+  font-size:80px;
+  color:#b266ff;
+  letter-spacing:6px;
+}
+
+.hero-content p{
+  font-size:20px;
+  color:white;
+  margin-top:20px;
+}
+
+/* SECTION */
+.section{
+  padding:120px 10%;
+  text-align:center;
+}
+
+h2{
+  font-size:45px;
+  margin-bottom:60px;
+  color:#b266ff;
+}
+
+/* DESCRIPTION SALON */
+.description p{
+  font-size:18px;
+  max-width:800px;
+  margin:auto;
+  color:#ddd;
+}
+
+/* CAROUSEL 3D */
+.wrapper{
+  display:flex;
+  justify-content:center;
+  height:400px;
+  margin-bottom:50px;
+}
+
+.inner{
+  position:relative;
+  width:250px;
+  height:350px;
+  transform-style:preserve-3d;
+  animation:rotate 40s linear infinite; /* rotation plus lente */
+}
+
+@keyframes rotate{
+  from{transform:perspective(1000px) rotateY(0);}
+  to{transform:perspective(1000px) rotateY(360deg);}
+}
+
+.card{
+  position:absolute;
+  width:100%;
+  height:100%;
+  border-radius:20px;
+  overflow:hidden;
+  transform:rotateY(calc(var(--i) * 36deg)) translateZ(450px); /* 10 images = 36deg */
+  box-shadow:0 0 30px rgba(178,102,255,0.5);
+}
+
+.card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:20px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  margin-bottom:50px;
+}
+
+.grid .item img{
+  width:100%;
+  border-radius:20px;
+  transition:0.5s;
+}
+
+.grid .item img:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 40px #b266ff;
+}
+
+.grid .item p{
+  margin-top:10px;
+  font-weight:500;
+}
+
+/* BOOKING */
+.booking form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.booking input, .booking select{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  background:#1a1a1a;
+  color:white;
+}
+
+.booking button{
+  padding:15px;
+  border:none;
+  border-radius:30px;
+  background:#b266ff;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.booking button:hover{
+  background:white;
+  color:#b266ff;
+}
+
+/* SOCIAL */
+.social-card ul{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  list-style:none;
+}
+
+.circle{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  background:#b266ff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:black;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.circle:hover{
+  transform:translateY(-10px);
+}
+
+/* TESTIMONIALES BULLES */
+.testimonial-bubbles{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.bubble{
+  background:#b266ff;
+  color:white;
+  padding:20px;
+  border-radius:30px;
+  max-width:300px;
+  position:relative;
+}
+
+.bubble::after{
+  content:'';
+  position:absolute;
+  bottom:-10px;
+  left:20px;
+  width:0;
+  height:0;
+  border-top:10px solid #b266ff;
+  border-left:10px solid transparent;
+  border-right:10px solid transparent;
+}
+
+/* FOOTER */
+footer{
+  padding:30px;
+  background:black;
+  color:#ddd;
+  text-align:center;
+}
